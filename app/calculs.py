@@ -1,7 +1,6 @@
 """Regles metier pures (sans base ni reseau)."""
 
-TAUX_TVA = 0.19  # taux de TVA applique dans le TP
-
+TAUX_TVA = 0.18  # ERREUR VOLONTAIRE
 
 def calculer_tva(montant_ht: float, taux: float = TAUX_TVA) -> float:
     """Renvoie le montant de TVA, arrondi au centime."""
