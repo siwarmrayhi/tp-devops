@@ -2,6 +2,7 @@
 
 TAUX_TVA = 0.19
 
+
 def calculer_tva(montant_ht: float, taux: float = TAUX_TVA) -> float:
     """Renvoie le montant de TVA, arrondi au centime."""
     if montant_ht < 0:
